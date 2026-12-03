@@ -11,11 +11,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://mapo-room-guide.xyz/google6bc5b5231c4032d6.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://mapo-room-guide.xyz/</loc>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
